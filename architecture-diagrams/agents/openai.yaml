@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Diagrams with Archify"
+  short_description: "Plan, create, and review diagrams with Archify"
+  default_prompt: "Use $architecture-diagrams to choose a view for the supplied material and deliver a validated Archify diagram with its editable source."
