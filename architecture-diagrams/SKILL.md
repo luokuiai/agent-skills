@@ -37,7 +37,7 @@ When revising a diagram, locate its editable source. Preserve approved terminolo
 
 For a series, start with an overview and split detailed views by reader question. Keep names and boundaries consistent. Verify how logical components map to processes and deployed instances.
 
-Use [layout patterns](references/layout-patterns.md) to compose the chosen view. For document figures, default to a white canvas, blue-gray structure, and restrained blue accents. Follow the [visual style guide](references/visual-style.md) for typography, color roles, and connector meanings. Reuse those decisions across a series.
+Use [layout patterns](references/layout-patterns.md) to compose the chosen view. For document overviews, use a white canvas, softly tinted sections, matching headings and line icons, and consistent dark text. Apply the [visual style guide](references/visual-style.md) when assigning colors to groups. Keep the same roles and meanings across a series.
 
 ## Create the diagram with Archify
 

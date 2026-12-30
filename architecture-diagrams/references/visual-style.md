@@ -18,27 +18,30 @@ Start with a 56 px outer margin, 24–32 px card padding, and 24–40 px between
 
 Estimate the displayed type size as `source size × displayed width / source width`. A 20 px label on a 1680 px canvas becomes 10 px in an 840 px column. If the text is hard to read, shorten labels, reduce columns, or split the figure. Increasing raster resolution alone preserves that displayed size.
 
-## Light palette
+## Overview palette
 
-Use whitespace, alignment, and type weight to establish hierarchy. Keep most surfaces white. Give blue one consistent purpose across the series, such as identifying the main path. Add teal only when a second relationship or outcome needs emphasis.
+Use white `#FFFFFF` for the canvas and gutters. Keep the figure title and feature names in dark ink `#1C2A3B` and supporting text in blue-gray `#45566D`. Let large, low-saturation backgrounds separate groups. Use a darker shade of each hue for the section heading and line icons.
 
-| Role | Color | Application |
-| --- | --- | --- |
-| Canvas and cards | `#FFFFFF` | Flat surfaces with generous whitespace |
-| Group background | `#F5F8FB` | Shared bands or column headers |
-| Divider | `#D6E0EA` | Subtle separators between aligned groups |
-| Primary ink | `#1E3046` | Figure titles, group names, and feature names |
-| Secondary ink | `#465C74` | Explanations, captions, and connector labels |
-| Slate | `#64788D` | Secondary paths and meaningful boundaries |
-| Blue | `#285D99` on `#EDF4FC` | Primary path, selected group, or header icons |
-| Teal | `#176D67` on `#EFF8F6` | Optional secondary emphasis |
+| Family and suggested role | Section fill | Heading and icon | Icon disc |
+| --- | --- | --- | --- |
+| Blue · primary surface | `#F1F6FD` to `#E6EFFB` | `#345C92` | `#DFEAF9` |
+| Sand · access | `#F9F5EF` | `#80603D` | `#F0E3D2` |
+| Lilac · external connections | `#F6F2FA` | `#624D83` | `#E8DEF3` |
+| Mint · shared resources | `#F0F7F6` | `#326562` | `#DBEDE9` |
+| Apricot · supporting process | `#FAF4EC` | `#80551E` | `#F6EACF` |
+| Blue-gray · common controls | `#F3F5F8` | `#495C77` | `#DCE8F8` |
+| Lavender · secondary functions | `#F8F4FB` | `#624D83` | `#EAE3F3` |
 
-For a feature grid, use the same pale header treatment across peer columns. Keep the cards white and align their text. A small blue icon beside each heading ties the columns together. For a comparison, tint a single option only when the evidence supports highlighting it. Label planned and optional items in words.
+Select the families that fit the content. For a single focal panel, use the blue gradient from top left to bottom right. Use solid fills elsewhere. Give peer groups equal visual weight and keep their headings aligned. Reserve white inset cards for distinct actions, examples, or detailed paths.
 
-Use flat fills and fine rules. Leave decorative gradients, shadows, and background grids out of document figures. When a boundary carries meaning, use a slate outline and a label. Keep Archify component types faithful to their roles, even when the native theme assigns additional colors.
+Place a fine rule below each section heading using the heading color at about 20% opacity. Separate neighboring groups with white space. For meaningful boundaries, add a visible outline and a label. Mark planned items with a dashed outline and a short status label.
+
+Center a line icon on a pale circular disc for each item in a shared band. When items refer to groups elsewhere, repeat those groups' icon and disc colors. Keep labels in the common text colors. Use smaller discs in compact rows and omit the disc where the icon already sits inside a tinted card.
+
+For native Archify output, preserve component types and legend meanings. When the theme cannot express the requested palette, follow the [export guide](export-guidelines.md) to style a separate editable document copy and inspect its rendered colors.
 
 ## Connections
 
 Reserve channels between groups. Prefer short orthogonal routes with arrowheads ending at the target boundary. Put labels on long clear segments, away from elbows and junctions. Use fine borders around 1–1.5 px and slightly heavier routes around 1.8–2 px at the reference width.
 
-For a runtime figure, use solid blue for direct calls, dashed teal for asynchronous work, and dotted slate for shared dependencies. Give each line style one meaning within a figure. Check that the labels and patterns still communicate the distinction in grayscale. Where Archify supplies a legend, verify that it matches the actual domain and visible relationships.
+For a runtime figure, use solid blue `#345C92` for direct calls, dashed teal `#326562` for asynchronous work, and dotted slate `#495C77` for shared dependencies. Give each line style one meaning within a figure. Check that the labels and patterns still communicate the distinction in grayscale. Where Archify supplies a legend, verify that it matches the actual domain and visible relationships.
