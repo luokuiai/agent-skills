@@ -37,7 +37,7 @@ Keep validation local. Do not push a branch or tag, open a PR or dispatch a work
 
 1. For a new release, verify the current source commit against the intended remote. Preserve unrelated work and use an isolated worktree when needed. Create a local release branch only if the workflow uses one.
 2. Use the repository's release tooling when available. Check its side effects before running it. For tag-derived versions, avoid inventing a version file. For file-based versions, update the authoritative fields and synchronize affected lockfiles, generated metadata and release notes as required.
-3. Preserve independent build numbers and unrelated package, dependency, fixture and data versions. Review generated changes for unexpected scope.
+3. When bumping a release version, set each affected package's existing per-version build counter to `1` and verify the resolved value. For Android, reset `versionBuild` if present and let the build script calculate `versionCode`. Preserve global counters and keep the current build sequence when resuming or rebuilding the same version. Leave unrelated package, dependency, fixture and data versions unchanged.
 4. Verify the effective versions for each affected output, inspect the diff and run `git diff --check` for unstaged edits or `git diff --cached --check` for staged edits. Run applicable tests and build checks locally using the repository's scripts or equivalent commands from CI. Report any checks that could not run locally.
 5. When authorized, commit only the intended release changes using repository conventions. Record the candidate commit and the next publication trigger.
 

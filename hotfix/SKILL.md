@@ -27,7 +27,8 @@ description: Prepare, test, version, publish, resume or inspect a production hot
 2. Follow the repository's review model. If it uses a hotfix integration branch, branch individual fixes from it and target their PRs back to it. For a backport, inspect the selected commits and their dependencies before applying them.
 3. Keep changes limited to the approved fixes. Compare the complete candidate with the deployed baseline, including commits already present on a maintenance branch. Resolve unexpected changes before publication.
 4. Exercise the failure scenario and run the required regression, build and acceptance checks on the integrated candidate. Record the tested commit. Recheck affected behavior after any further changes.
-5. Follow the repository's ordering for scope freeze, testing and version updates. If the version bump requires prior acceptance, verify that evidence even for a version-only request. Use the project's version tooling, synchronize affected lockfiles and preserve independent build numbers. Check the effective versions, final diff and required release checks.
+5. Follow the repository's ordering for scope freeze, testing and version updates. If the version bump requires prior acceptance, verify that evidence even for a version-only request. Use the project's version tooling and synchronize affected lockfiles.
+6. When bumping the patch version, set each affected package's existing per-version build counter to `1`. For Android, reset `versionBuild` if present and let the build script calculate `versionCode`. Preserve global counters and keep the current build sequence when resuming or rebuilding the same version. Verify the effective versions and build numbers, review the final diff and run required release checks.
 
 ## Publish and propagate
 
